@@ -1,0 +1,5 @@
+# 编译/缓存产物（删除禁令：废弃文件请改名加 .del_cc 后缀）
+__pycache__/
+*.py[cod]
+*.del_cc/
+*.del_cc
